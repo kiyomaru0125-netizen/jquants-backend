@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:20:38.249Z",
+  "generatedAt": "2026-12-17T06:39:57.627Z",
   "criteria": {
     "minYieldPct": 3.5,
     "maxPer": 15,
@@ -17,19 +17,19 @@
     "流動比率150%以上(決算サマリーにデータが無いため)"
   ],
   "coverage": {
-    "screened": 4466,
-    "totalListed": 4466,
+    "screened": 4476,
+    "totalListed": 4476,
     "currentRatio": 0
   },
   "passCounts": {
     "yield": 953,
-    "eps": 2437,
+    "eps": 2436,
     "per": 2526,
     "roe": 972,
     "roa": 392,
     "roic": 1224,
-    "currentRatio": 4466,
-    "payout": 1984
+    "currentRatio": 4476,
+    "payout": 1983
   },
   "matches": [
     {
